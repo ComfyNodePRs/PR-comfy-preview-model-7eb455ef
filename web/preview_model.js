@@ -513,14 +513,14 @@ const previewModelExtension = {
     
     setup: async function(app) {
         // 設定値の取得
-        const enableValue = app.ui.settings.getSettingValue(enableSetting.id, enableSetting.defaultValue);
-        const heightValue = app.ui.settings.getSettingValue(heightSetting.id, heightSetting.defaultValue);
-        const videoVolumeValue = app.ui.settings.getSettingValue(videoVolumeSetting.id, videoVolumeSetting.defaultValue);
-        const videoAutoplayValue = app.ui.settings.getSettingValue(videoAutoplaySetting.id, videoAutoplaySetting.defaultValue);
-        const videoLoopValue = app.ui.settings.getSettingValue(videoLoopSetting.id, videoLoopSetting.defaultValue);
-        const audioVolumeValue = app.ui.settings.getSettingValue(audioVolumeSetting.id, audioVolumeSetting.defaultValue);
-        const audioAutoplayValue = app.ui.settings.getSettingValue(audioAutoplaySetting.id, audioAutoplaySetting.defaultValue);
-        const audioLoopValue = app.ui.settings.getSettingValue(audioLoopSetting.id, audioLoopSetting.defaultValue);
+        const enableValue = app.ui.settings.getSettingValue(enableSetting.id);
+        const heightValue = app.ui.settings.getSettingValue(heightSetting.id);
+        const videoVolumeValue = app.ui.settings.getSettingValue(videoVolumeSetting.id);
+        const videoAutoplayValue = app.ui.settings.getSettingValue(videoAutoplaySetting.id);
+        const videoLoopValue = app.ui.settings.getSettingValue(videoLoopSetting.id);
+        const audioVolumeValue = app.ui.settings.getSettingValue(audioVolumeSetting.id);
+        const audioAutoplayValue = app.ui.settings.getSettingValue(audioAutoplaySetting.id);
+        const audioLoopValue = app.ui.settings.getSettingValue(audioLoopSetting.id);
         
         // 個別設定メソッドで反映
         previewManager.setEnabled(enableValue);
